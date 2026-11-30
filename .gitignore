@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*audit*.json
+*trainer*.json
+!examples/sample_trainer_findings.json
