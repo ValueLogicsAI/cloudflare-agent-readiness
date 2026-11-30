@@ -6,7 +6,23 @@ A free, local, read-only Cloudflare inventory and security readiness assessment 
 
 [Real ROI AI Agent / ValueVault](https://realroiagent.com/) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Synthetic sample](examples/sample_trainer_findings.json)
 
-## Quick start
+## Start without a Cloudflare token
+
+Run the new [repository readiness scanner](docs/REPOSITORY_READINESS.md) first (Python 3.11+ on macOS/Linux). Inspect a public GitHub repository by URL, or inspect your own private checkout locally without uploading it or supplying any credentials.
+
+```sh
+python3 cf_repo_readiness.py --local /absolute/path/to/your/agent --out "$HOME/repo-readiness.json"
+```
+
+For a public repository:
+
+```sh
+python3 cf_repo_readiness.py --repo https://github.com/OWNER/REPO --out "$HOME/repo-readiness.json"
+```
+
+This is a static inventory, not a live security or recovery certification. Proceed to the account assessment below to inspect the deployed environment.
+
+## Quick start — live Cloudflare account
 
 Requires Python 3.10+; no third-party runtime dependencies.
 
