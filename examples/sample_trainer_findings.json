@@ -1,0 +1,29 @@
+{
+  "schema": "valuevault.security.findings.v0.2",
+  "assessment_status": "INCOMPLETE",
+  "findings": [
+    {
+      "code": "CF-READ-1",
+      "status": "BLOCKED",
+      "area": "access",
+      "recommendation": "Check the exact endpoint, token type, account scope and required read permission. Do not add write permissions to resolve a read failure.",
+      "documentation": "https://developers.cloudflare.com/fundamentals/api/reference/permissions/"
+    },
+    {
+      "code": "CF-RECOVERY",
+      "status": "UNVERIFIED",
+      "area": "Recovery",
+      "recommendation": "Compare resources, secret references and runtime bindings to sealed backup manifests; require an isolated restore test.",
+      "documentation": "https://developers.cloudflare.com/fundamentals/api/reference/permissions/"
+    }
+  ],
+  "failed_reads": [
+    {
+      "check": "access",
+      "status": "BLOCKED",
+      "http": 403,
+      "cloudflare_codes": []
+    }
+  ],
+  "instruction": "Synthetic example only; no customer or internal account data. Explain findings using official documentation; never request secrets or change configuration."
+}
